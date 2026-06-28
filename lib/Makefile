@@ -47,7 +47,7 @@ OSX_O =
 
 # backtrace/bcheck/run only for native compiler
 Nat = $(if $X,no,)
-Cbt = $(Nat)$(subst yes,,$(CONFIG_backtrace))
+Cbt = no
 Cbc = $(Cbt)$(subst yes,,$(CONFIG_bcheck))
 
 $(Nat)COMMON_O += runmain.o tcov.o
